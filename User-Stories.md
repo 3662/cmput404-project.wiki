@@ -1,6 +1,6 @@
 # User Stories
 
-Taken from [project description](https://github.com/abramhindle/CMPUT404-project-socialdistribution/blob/master/project.org). Write you name next to the user story if you are interested in working on it.
+Taken from [project description](https://github.com/abramhindle/CMPUT404-project-socialdistribution/blob/master/project.org). Write you name next to a user story if you are interested in working on it.
 
 1. As an author I want to make public posts.
 1. As an author I want to edit public posts.
