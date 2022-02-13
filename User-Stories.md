@@ -21,7 +21,7 @@ Taken from [project description](https://github.com/abramhindle/CMPUT404-project
 1. As an author, I want to delete my own public posts.
 1. As an author, I want to befriend local authors
 1. As an author, I want to befriend remote authors
-1. As an author, I want to feel safe about sharing images and posts with my friends – images shared to friends should only be visible to friends.[public images are public]
+1. As an author, I want to feel safe about sharing images and posts with my friends – images shared to friends should only be visible to friends. [public images are public]
 1. As an author, when someone sends me a friends only-post I want to see the likes.
 1. As an author, comments on friend posts are private only to me the original author.
 1. As an author, I want un-befriend local and remote authors
