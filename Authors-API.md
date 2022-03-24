@@ -1,14 +1,14 @@
-URL: /service/authors
+## URL: /service/authors
 
 - **GET [local, remote]**: Retrieves all author profiles in the server (paginated)
 
     - Default _page = 1, size = 15_
 
-Example query with pagination:
+### Example query with pagination:
 
 - /service/authors?page=3&size=10
 
-Example request:
+### Example request:
 
 ```
 GET /service/authors HTTP/1.1
@@ -18,10 +18,35 @@ Accept: application/json
 Accept-Charset: utf-8
 ``` 
 
-Example response:
+### Example response:
+```python
+{
+    "type": "authors",      
+    "items":[
+        {
+            "type":"author",
+            "id":"http://127.0.0.1:5454/service/authors/1d698d25ff008f7538453c120f581471",
+            "url":"http://127.0.0.1:5454/authors/1d698d25ff008f7538453c120f581471",
+            "host":"http://127.0.0.1:5454/",
+            "displayName":"Greg Johnson",
+            "github": "http://github.com/gjohnson",
+            "profileImage": "https://i.imgur.com/k7XVwpB.jpeg"
+        },
+        {
+            "type":"author",
+            "id":"http://127.0.0.1:5454/service/authors/9de17f29c12e8f97bcbbd34cc908f1baba40658e",
+            "host":"http://127.0.0.1:5454/",
+            "displayName":"Lara Croft",
+            "url":"http://127.0.0.1:5454/authors/9de17f29c12e8f97bcbbd34cc908f1baba40658e",
+            "github": "http://github.com/laracroft",
+            "profileImage": "https://i.imgur.com/k7XVwpB.jpeg"
+        }
+    ]
+}    
 ```
-```
-Possible errors:
+**Note:** By sending a GET request author's id, you can get an API object of that author. By redirecting to author's URL, you can view that author's profile page.
+
+### Possible errors:
 
 | Error Code | Description |
 | ---------- | ----------- |
