@@ -2,7 +2,7 @@ All API calls must be requested to this domain: https://cmput-404-w22-project-gr
 
 ## Table of Contents
 - [Authors](https://github.com/3662/cmput404-project/wiki/Authors-API)
-- Single Author
+- [Single Author](https://github.com/3662/cmput404-project/wiki/Single-Author-API)
 - Followers
 - Friend/Follow Request
 - Post
