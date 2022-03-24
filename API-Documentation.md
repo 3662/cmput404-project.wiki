@@ -1,7 +1,7 @@
 All API calls must be requested to this domain: https://cmput-404-w22-project-group09.herokuapp.com
 
 ## Table of Contents
-- [Authors]()
+- [Authors](https://github.com/3662/cmput404-project/wiki/Authors-API)
 - Single Author
 - Followers
 - Friend/Follow Request
