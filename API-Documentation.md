@@ -11,4 +11,4 @@ All API calls must be requested to this domain: https://cmput-404-w22-project-gr
 - Comments
 - Likes
 - Liked
-- Inbox
+- [Inbox](https://github.com/3662/cmput404-project/wiki/Inbox-API)
