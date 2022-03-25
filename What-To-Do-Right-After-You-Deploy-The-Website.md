@@ -5,9 +5,14 @@ $ heroku run python manage.py createsuperuser
 ```
 2. Go to /admin
 3. Click _Add_ button next to ServerNode
-4. For the local server, you only have to fill up _host_ field. Leave the username and password fields empty.
-5. Check _is_local_ field.
-  - You have to ensure this field is checked. Otherwise, you will get 403 Forbidden for all local requests.
+4. Fill up _host_ field.
+5. For username and password fields, use the following for both _receiving_ and _sending_ usernames and passwords:
+```
+username: localserver
+password: pwdlocal
+```
+6. Check _is_local_ field.
+  - You have to ensure this field is checked. Otherwise, you will get 401 Unauthorized for all local requests even if you give valid credentials.
 
 
 ## What to write on _host_ field?
