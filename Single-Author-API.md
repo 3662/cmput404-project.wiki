@@ -56,6 +56,11 @@ What are _id_ and _url_ fields?
 | ----- | ---- | ----------- |
 | id | url | You get the API object of the author by sending a GET request to it |
 | url | url | You can redirect to it to view the profile page of the author |
+
+If successful, it will return
+| Code | Description |
+| ---- | ----------- |
+| 200 OK | The author profile is updated |
  
 Possible errors:
 
