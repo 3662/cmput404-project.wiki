@@ -22,4 +22,4 @@ host: some-heroku-app.com
 
 You click SAVE after you fill out the fields like this:
 
-![ServerNode local example](d)
+![ServerNode local example](https://github.com/3662/cmput404-project/blob/main/doc/servernode-local-example.png)
