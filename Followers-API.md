@@ -47,7 +47,7 @@ What are _id_ and _url_ fields?
 Success code:
 | Code | Description |
 | ---- | ----------- |
-| 200 OK | The author API object is returned |
+| 200 OK | The list of follower author API objects is returned |
 
 Possible errors:
 | Error Code | Description |
