@@ -53,7 +53,7 @@ What are _id_ and _url_ fields?
 Success code:
 | Code | Description |
 | ---- | ----------- |
-| 200 OK | The list of author API objects are updated |
+| 200 OK | The list of author API objects is updated |
 
 Possible errors:
 
