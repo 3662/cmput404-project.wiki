@@ -60,4 +60,4 @@ Possible errors:
 | Error Code | Description |
 | ---------- | ----------- |
 | 401 Unauthorized | Invalid server node username and password |
-| 404 Not Found | An author with author_id does not exist |
+| 404 Not Found | An author with author_id does not exist, or the page does not exist|
