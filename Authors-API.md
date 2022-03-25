@@ -44,7 +44,11 @@ Accept-Charset: utf-8
     ]
 }    
 ```
-**Note:** By sending a GET request author's id, you can get an API object of that author. By redirecting to author's URL, you can view that author's profile page.
+What are _id_ and _url_ fields?
+| Field | Type | Description |
+| ----- | ---- | ----------- |
+| id | url | You get the API object of the author by sending a GET request to it |
+| url | url | You can redirect to it to view the profile page of the author |
 
 ### Possible errors:
 
