@@ -4,11 +4,11 @@
 
     - Default _page = 1, size = 15_
 
-### Example query with pagination:
+Example query with pagination:
 
 - /service/authors?page=3&size=10
 
-### Example request:
+Example request:
 
 ```
 GET /service/authors HTTP/1.1
@@ -18,7 +18,7 @@ Accept: application/json
 Accept-Charset: utf-8
 ``` 
 
-### Example response:
+Example response:
 ```python
 {
     "type": "authors",      
@@ -50,7 +50,12 @@ What are _id_ and _url_ fields?
 | id | url | You get the API object of the author by sending a GET request to it |
 | url | url | You can redirect to it to view the profile page of the author |
 
-### Possible errors:
+Success code:
+| Code | Description |
+| ---- | ----------- |
+| 200 OK | The author profile is updated |
+
+Possible errors:
 
 | Error Code | Description |
 | ---------- | ----------- |
