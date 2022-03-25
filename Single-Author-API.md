@@ -2,7 +2,7 @@
 
 - **GET [local, remote]**: Returns the detail of an author with author_id.
 
-Example request
+Example request:
 ```
 GET /service/authors/bfc69dea-fa71-4ac4-9fba-59a77d8cd638 HTTP/1.1
 Host: <host_name>
@@ -11,7 +11,7 @@ Accept: application/json
 Accept-Charset: utf-8
 ``` 
 
-Example response
+Example response:
 ```
 {
     "type":"author",
