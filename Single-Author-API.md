@@ -34,7 +34,7 @@ Possible errors:
 
 - **POST [local]**: Updates the profile of author with author_id
 
-  - Author must be authenticated.
+  - **Author must be authenticated!**
 
 Example request
 ```
@@ -51,7 +51,12 @@ Host: <host_name>
     "profileImage": "https://different-image.com"
 }
 ``` 
-
+What are _id_ and _url_ fields?
+| Field | Type | Description |
+| ----- | ---- | ----------- |
+| id | url | You get the API object of the author by sending a GET request to it |
+| url | url | You can redirect to it to view the profile page of the author |
+ 
 Possible errors:
 
 | Error Code | Description |
