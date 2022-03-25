@@ -19,25 +19,25 @@ Accept-Charset: utf-8
 ``` 
 
 Example response:
-```python
+```json
 {
     "type": "authors",      
     "items":[
         {
-            "type":"author",
-            "id":"http://127.0.0.1:5454/service/authors/bfc69dea-fa71-4ac4-9fba-59a77d8cd638",
-            "url":"http://127.0.0.1:5454/authors/bfc69dea-fa71-4ac4-9fba-59a77d8cd638",
-            "host":"http://127.0.0.1:5454/",
-            "displayName":"Greg Johnson",
+            "type": "author",
+            "id": "http://127.0.0.1:5454/service/authors/bfc69dea-fa71-4ac4-9fba-59a77d8cd638",
+            "url": "http://127.0.0.1:5454/authors/bfc69dea-fa71-4ac4-9fba-59a77d8cd638",
+            "host": "http://127.0.0.1:5454/",
+            "displayName": "Greg Johnson",
             "github": "http://github.com/gjohnson",
             "profileImage": "https://i.imgur.com/k7XVwpB.jpeg"
         },
         {
-            "type":"author",
-            "id":"http://127.0.0.1:5454/service/authors/46fbb372-990c-4f4e-9160-880fe0727a80",
-            "host":"http://127.0.0.1:5454/",
-            "displayName":"Lara Croft",
-            "url":"http://127.0.0.1:5454/authors/46fbb372-990c-4f4e-9160-880fe0727a80",
+            "type": "author",
+            "id": "http://127.0.0.1:5454/service/authors/46fbb372-990c-4f4e-9160-880fe0727a80",
+            "host": "http://127.0.0.1:5454/",
+            "displayName": "Lara Croft",
+            "url": "http://127.0.0.1:5454/authors/46fbb372-990c-4f4e-9160-880fe0727a80",
             "github": "http://github.com/laracroft",
             "profileImage": "https://i.imgur.com/k7XVwpB.jpeg"
         }
