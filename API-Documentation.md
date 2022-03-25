@@ -4,6 +4,7 @@ All API calls must be requested to this domain: https://cmput-404-w22-project-gr
 - [Authors](https://github.com/3662/cmput404-project/wiki/Authors-API)
 - [Single Author](https://github.com/3662/cmput404-project/wiki/Single-Author-API)
 - [Followers](https://github.com/3662/cmput404-project/wiki/Followers-API)
+- [Single Follower](https://github.com/3662/cmput404-project/wiki/Single-Follower-API)
 - Friend/Follow Request
 - Post
 - Image Post
