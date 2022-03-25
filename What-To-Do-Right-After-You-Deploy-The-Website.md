@@ -1,5 +1,5 @@
 ## Set Up Local Server
-1. Create a superuser
+1. Create a superuser:
 ```bash
 $ heroku run python manage.py createsuperuser
 ```
