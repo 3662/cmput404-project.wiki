@@ -12,13 +12,13 @@ Accept-Charset: utf-8
 ``` 
 
 Example response:
-```
+```json
 {
-    "type":"author",
-    "id":"http://127.0.0.1:5454/service/authors/bfc69dea-fa71-4ac4-9fba-59a77d8cd638",
-    "url":"http://127.0.0.1:5454/authors/bfc69dea-fa71-4ac4-9fba-59a77d8cd638",
-    "host":"http://127.0.0.1:5454/",
-    "displayName":"Greg Johnson",
+    "type": "author",
+    "id": "http://127.0.0.1:5454/service/authors/bfc69dea-fa71-4ac4-9fba-59a77d8cd638",
+    "url": "http://127.0.0.1:5454/authors/bfc69dea-fa71-4ac4-9fba-59a77d8cd638",
+    "host": "http://127.0.0.1:5454/",
+    "displayName": "Greg Johnson",
     "github": "http://github.com/gjohnson",
     "profileImage": "https://i.imgur.com/k7XVwpB.jpeg"
 }
@@ -42,15 +42,18 @@ POST /service/authors/bfc69dea-fa71-4ac4-9fba-59a77d8cd638 HTTP/1.1
 Host: <host_name>
 
 {
-    "type":"author",
-    "id":"http://127.0.0.1:5454/service/authors/bfc69dea-fa71-4ac4-9fba-59a77d8cd638",
-    "url":"http://127.0.0.1:5454/authors/bfc69dea-fa71-4ac4-9fba-59a77d8cd638",
-    "host":"http://127.0.0.1:5454/",
-    "displayName":"Greg Johnson",
+    "type": "author",
+    "id": "http://127.0.0.1:5454/service/authors/bfc69dea-fa71-4ac4-9fba-59a77d8cd638",
+    "url": "http://127.0.0.1:5454/authors/bfc69dea-fa71-4ac4-9fba-59a77d8cd638",
+    "host": "http://127.0.0.1:5454/",
+    "displayName": "Greg Johnson",
     "github": "http://github.com/gjohnson",
     "profileImage": "https://different-image.com"
 }
 ``` 
+
+There is no return object.
+
 What are _id_ and _url_ fields?
 | Field | Type | Description |
 | ----- | ---- | ----------- |
