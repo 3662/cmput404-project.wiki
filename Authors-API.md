@@ -35,9 +35,9 @@ Example response:
         {
             "type": "author",
             "id": "http://127.0.0.1:5454/service/authors/46fbb372-990c-4f4e-9160-880fe0727a80",
+            "url": "http://127.0.0.1:5454/authors/46fbb372-990c-4f4e-9160-880fe0727a80",
             "host": "http://127.0.0.1:5454/",
             "displayName": "Lara Croft",
-            "url": "http://127.0.0.1:5454/authors/46fbb372-990c-4f4e-9160-880fe0727a80",
             "github": "http://github.com/laracroft",
             "profileImage": "https://i.imgur.com/k7XVwpB.jpeg"
         }
