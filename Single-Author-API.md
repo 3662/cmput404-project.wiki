@@ -23,8 +23,19 @@ Example response:
     "profileImage": "https://i.imgur.com/k7XVwpB.jpeg"
 }
 ```
-Possible errors:
 
+What are _id_ and _url_ fields?
+| Field | Type | Description |
+| ----- | ---- | ----------- |
+| id | url | You get the API object of the author by sending a GET request to it |
+| url | url | You can redirect to it to view the profile page of the author |
+
+Success code:
+| Code | Description |
+| ---- | ----------- |
+| 200 OK | The author API object is returned |
+
+Possible errors:
 | Error Code | Description |
 | ---------- | ----------- |
 | 401 Unauthorized | Invalid server node username and password |
