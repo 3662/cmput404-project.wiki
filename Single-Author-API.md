@@ -66,7 +66,6 @@ Success code:
 | 200 OK | The author profile is updated |
  
 Possible errors:
-
 | Error Code | Description |
 | ---------- | ----------- |
 | 400 Bad Request | Form data is invalid |
