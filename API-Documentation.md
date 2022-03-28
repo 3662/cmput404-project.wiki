@@ -9,6 +9,7 @@ All API calls must be requested to this domain: https://cmput-404-w22-project-gr
 - Post
 - Image Post
 - Comments
-- Likes
+- [Post Likes](https://github.com/3662/cmput404-project/wiki/Post-Likes-API)
+- [Comment Likes](https://github.com/3662/cmput404-project/wiki/Comment-Likes-API)
 - [Liked](https://github.com/3662/cmput404-project/wiki/Liked-API)
 - [Inbox](https://github.com/3662/cmput404-project/wiki/Inbox-API)
