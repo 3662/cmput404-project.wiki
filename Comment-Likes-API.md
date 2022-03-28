@@ -1,4 +1,4 @@
-## URL: /service/authors/{author_id}/posts/{post_id}/comments{comment_id}/likes
+## URL: /service/authors/{author_id}/posts/{post_id}/comments/{comment_id}/likes
 
 - **GET [local, remote]**: Returns a list of likes from other authors on the comment with comment_id on the post with post_id written by the author with author_id.
 
