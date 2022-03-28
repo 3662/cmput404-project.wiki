@@ -1,6 +1,6 @@
 ## URL: /service/authors/{author_id}/posts/{post_id}/likes
 
-- **GET [local, remote]** Returns a list of likes from other authors on the post with post_id written by the author with author_id
+- **GET [local, remote]**: Returns a list of likes from other authors on the post with post_id written by the author with author_id
 
 Example request:
 ```
@@ -44,4 +44,4 @@ Possible errors:
 | Error Code | Description |
 | ---------- | ----------- |
 | 401 Unauthorized | Invalid server node username and password |
-| 404 Not Found | An author with author_id or post with post_id does not exist |
+| 404 Not Found | An author with author_id or a post with post_id does not exist |
