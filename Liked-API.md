@@ -4,7 +4,7 @@
 
 Example request:
 ```
-GET /service/authors/bfc69dea-fa71-4ac4-9fba-59a77d8cd638/inbox HTTP/1.1
+GET /service/authors/bfc69dea-fa71-4ac4-9fba-59a77d8cd638/liked HTTP/1.1
 Host: <host_name>
 Authorization: Basic aGVsbG86d29ybGQ=
 Accept: application/json
