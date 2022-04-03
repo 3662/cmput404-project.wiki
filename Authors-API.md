@@ -21,7 +21,8 @@ Accept-Charset: utf-8
 Example response:
 ```json
 {
-    "type": "authors",      
+    "type": "authors",
+    "count": 2,
     "items":[
         {
             "type": "author",
